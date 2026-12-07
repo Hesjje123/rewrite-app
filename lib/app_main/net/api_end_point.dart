@@ -1,5 +1,6 @@
+import 'package:dio/dio.dart';
+import 'package:get/get.dart';
 import 'api_service.dart';
-import 'api_end_point.dart';
 
 /// 接口定义点（原包 net/api_end_point.dart 的付费子集已删除）。
 /// 新增接口在此登记，服务端同步配置路由。

@@ -3,7 +3,7 @@
 class Env {
   final String appName = 'RewriteApp';
   final String apiHost = 'https://appp1api.cs-intell.com';
-  final String[] apiMirrors = [
+  final List<String> apiMirrors = [
     'https://appp1api.cs-intell.com',
     'https://aapi.cffapi.com',
     'https://bpi.vjasp.com',
