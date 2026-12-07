@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import '../../net/api_end_point.dart';
-import 'ai_center_page.dart';
 
 /// AI 板块（独立底部导航：原包 ai_bottom_nav_page）
 class AiBottomNavPage extends StatefulWidget {
