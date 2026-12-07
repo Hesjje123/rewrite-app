@@ -73,7 +73,7 @@ class _OfficialGroupPageState extends State<OfficialGroupPage> {
                     Row(
                       children: [
                         CircleAvatar(
-                          backgroundColor: Colors.blue[50],
+                          backgroundColor: Color(0xFFE3F2FD),
                           child: const Icon(Icons.groups, color: Colors.blue),
                         ),
                         const SizedBox(width: 10),
@@ -91,7 +91,7 @@ class _OfficialGroupPageState extends State<OfficialGroupPage> {
                                   padding: const EdgeInsets.symmetric(
                                       horizontal: 6, vertical: 1),
                           decoration: BoxDecoration(
-                                    color: Colors.blue[50],
+                                    color: Color(0xFFE3F2FD),
                                     borderRadius: BorderRadius.circular(4),
                                   ),
                                   child: const Text('官方',
@@ -106,7 +106,7 @@ class _OfficialGroupPageState extends State<OfficialGroupPage> {
                     const SizedBox(height: 8),
                     Text(g['desc'] as String,
                         style: const TextStyle(
-                            fontSize: 13, color: Colors.grey[700])),
+                            fontSize: 13, color: Color(0xFF616161))),
                     const SizedBox(height: 6),
                     Text('${g['memberCount']} 成员',
                         style: const TextStyle(

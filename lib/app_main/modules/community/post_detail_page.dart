@@ -86,7 +86,7 @@ class _PostDetailPageState extends State<PostDetailPage> {
                             hintText: '写评论…',
                             border: InputBorder.none,
                             filled: true,
-                            fillColor: Colors.grey[200],
+                            fillColor: Color(0xFFEEEEEE),
                           ),
                         ),
                       ),

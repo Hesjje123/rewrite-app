@@ -102,7 +102,7 @@ class _AllPostPageState extends State<AllPostPage> {
                           horizontal: 12, vertical: 6),
                       child: ListTile(
                         leading: CircleAvatar(
-                          backgroundColor: Colors.grey[300],
+                          backgroundColor: Color(0xFFE0E0E0),
                           child: Text(
                               (p['nickname'] ?? '?')[0],
                               style: const TextStyle(fontSize: 14)),

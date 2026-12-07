@@ -82,7 +82,7 @@ class _MineLockScreenPageState extends State<MineLockScreenPage> {
                 width: 44,
                 height: 52,
                 decoration: BoxDecoration(
-                  color: Colors.grey[100],
+                  color: Color(0xFFF5F5F5),
                   border: Border.all(
                     color: _error != null ? Colors.red : Colors.grey,
                     width: 1.5,
@@ -120,7 +120,7 @@ class _MineLockScreenPageState extends State<MineLockScreenPage> {
                                 child: Padding(
                                   padding: const EdgeInsets.symmetric(horizontal: 6),
                                   child: Material(
-                                    color: Colors.grey[100],
+                                    color: Color(0xFFF5F5F5),
                                     borderRadius: BorderRadius.circular(10),
                                     child: InkWell(
                                       borderRadius: BorderRadius.circular(10),
@@ -144,7 +144,7 @@ class _MineLockScreenPageState extends State<MineLockScreenPage> {
                       child: Padding(
                         padding: const EdgeInsets.symmetric(horizontal: 6),
                         child: Material(
-                          color: Colors.grey[100],
+                          color: Color(0xFFF5F5F5),
                           borderRadius: BorderRadius.circular(10),
                           child: InkWell(
                             borderRadius: BorderRadius.circular(10),
@@ -165,7 +165,7 @@ class _MineLockScreenPageState extends State<MineLockScreenPage> {
                       child: Padding(
                         padding: const EdgeInsets.symmetric(horizontal: 6),
                         child: Material(
-                          color: Colors.blue[50],
+                          color: Color(0xFFE3F2FD),
                           borderRadius: BorderRadius.circular(10),
                           child: InkWell(
                             borderRadius: BorderRadius.circular(10),

@@ -30,7 +30,7 @@ class PostCardWidget extends StatelessWidget {
                 children: [
                   CircleAvatar(
                     radius: 16,
-                    backgroundColor: Colors.grey[300],
+                    backgroundColor: Color(0xFFE0E0E0),
                     backgroundImage: author.isNotEmpty
                         ? CachedNetworkImageProvider(author)
                         : null,
@@ -56,11 +56,11 @@ class PostCardWidget extends StatelessWidget {
                       imageBuilder: (_, __) => const SizedBox(),
                       placeholder: (_, __) => Container(
                         height: 160,
-                        color: Colors.grey[200],
+                        color: Color(0xFFEEEEEE),
                       ),
                       errorWidget: (_, __, ___) => Container(
                         height: 160,
-                        color: Colors.grey[200],
+                        color: Color(0xFFEEEEEE),
                         child: const Center(child: Icon(Icons.broken_image)),
                       ),
                     ),

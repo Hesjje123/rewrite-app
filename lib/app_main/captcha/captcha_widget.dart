@@ -118,9 +118,9 @@ class _CaptchaWidgetState extends State<CaptchaWidget> {
                     CachedNetworkImage(
                       imageUrl: widget.bgImage ?? '',
                       fit: BoxFit.cover,
-                      placeholder: (_, __) => Container(color: Colors.grey[200]),
+                      placeholder: (_, __) => Container(color: Color(0xFFEEEEEE)),
                       errorWidget: (_, __, ___) => Container(
-                        color: Colors.grey[300],
+                        color: Color(0xFFE0E0E0),
                         child: const Icon(Icons.extension,
                             size: 56, color: Colors.white70),
                       ),

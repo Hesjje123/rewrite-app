@@ -33,7 +33,7 @@ class _MyFocusPageState extends State<MyFocusPage> {
                 final u = _users[index];
                 return ListTile(
                   leading: CircleAvatar(
-                    backgroundColor: Colors.grey[300],
+                    backgroundColor: Color(0xFFE0E0E0),
                     child: Text((u['nickname'] ?? '?')[0],
                         style: const TextStyle(fontSize: 16)),
                   ),
@@ -46,7 +46,7 @@ class _MyFocusPageState extends State<MyFocusPage> {
                           padding: const EdgeInsets.symmetric(
                               horizontal: 6, vertical: 1),
                           decoration: BoxDecoration(
-                            color: Colors.green[50],
+                            color: Color(0xFFE8F5E9),
                             borderRadius: BorderRadius.circular(4),
                           ),
                           child: const Text('互相关注',

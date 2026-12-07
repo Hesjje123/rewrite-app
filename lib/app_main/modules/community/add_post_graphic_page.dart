@@ -67,7 +67,7 @@ class _AddPostGraphicPageState extends State<AddPostGraphicPage> {
                   width: 100,
                   height: 100,
                   decoration: BoxDecoration(
-                    color: Colors.grey[300],
+                    color: Color(0xFFE0E0E0),
                     borderRadius: BorderRadius.circular(8),
                   ),
                   child: ClipRRect(
@@ -101,7 +101,7 @@ class _AddPostGraphicPageState extends State<AddPostGraphicPage> {
               hintText: '分享你的想法…',
               border: InputBorder.none,
               filled: true,
-              fillColor: Colors.grey[200],
+              fillColor: Color(0xFFEEEEEE),
             ),
           ),
         ],

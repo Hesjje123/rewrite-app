@@ -34,9 +34,9 @@ class BannerWidget extends StatelessWidget {
             CachedNetworkImage(
               imageUrl: url,
               fit: BoxFit.cover,
-              placeholder: (_, __) => Container(color: Colors.grey[200]),
+              placeholder: (_, __) => Container(color: Color(0xFFEEEEEE)),
               errorWidget: (_, __, ___) => Container(
-                color: Colors.grey[200],
+                color: Color(0xFFEEEEEE),
                 child: const Icon(Icons.image_outlined, size: 40),
               ),
             ),

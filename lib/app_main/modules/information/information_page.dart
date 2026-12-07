@@ -112,7 +112,7 @@ class _InformationPageState extends State<InformationPage>
                               n['unread'] == true || n['read'] == false;
                           return ListTile(
                             leading: CircleAvatar(
-                              backgroundColor: unread ? Colors.red : Colors.grey[300],
+                              backgroundColor: unread ? Colors.red : Color(0xFFE0E0E0),
                               child: const Icon(Icons.campaign, size: 18),
                     ),
                             title: Text(n['title'] ?? '系统通知'),

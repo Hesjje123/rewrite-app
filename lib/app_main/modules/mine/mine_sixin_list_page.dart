@@ -56,7 +56,7 @@ class _MineSixinListPageState extends State<MineSixinListPage> {
                         padding: const EdgeInsets.symmetric(
                             horizontal: 8, vertical: 2),
                         decoration: BoxDecoration(
-                          color: Colors.blue[50],
+                          color: Color(0xFFE3F2FD),
                           borderRadius: BorderRadius.circular(6),
                         ),
                         child: Text(item['mood'] as String,

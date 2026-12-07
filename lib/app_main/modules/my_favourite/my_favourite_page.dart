@@ -78,7 +78,7 @@ class _MyFavouritePageState extends State<MyFavouritePage>
                     itemCount: _posts.length,
                     buildItem: (p) => ListTile(
                       leading: CircleAvatar(
-                        backgroundColor: Colors.grey[300],
+                        backgroundColor: Color(0xFFE0E0E0),
                         child: Text((p['nickname'] ?? '?')[0]),
                       ),
                       title: Text((p['content'] ?? p['desc'] ?? '')
