@@ -43,8 +43,7 @@ class _VideoDetailPageState extends State<VideoDetailPage> {
                 AspectRatio(
                   aspectRatio: 16 / 9,
                   child: url.isEmpty
-                      ? const AspectRatio(
-                          child: Center(child: Text('视频源字段待按原包 videos 模块对齐')))
+                      ? const Center(child: Text('视频源字段待按原包 videos 模块对齐'))
                       : ClipRRect(
                           borderRadius: const BorderRadius.vertical(
                               bottom: Radius.circular(8)),
