@@ -87,8 +87,8 @@ class Routers {
     GetPage(name: '/search', page: () => const SearchPage()),
     GetPage(
       name: '/searchResult',
-      page: (ctx) =>
-          SearchResultPage(keyword: ctx.arguments?['keyword'] ?? ''),
+      page: () => SearchResultPage(
+          keyword: (Get.arguments?['keyword'] ?? '').toString()),
     ),
     GetPage(name: '/horror', page: () => const HorrorPage()),
     GetPage(name: '/outerNet', page: () => const OuterNetPage()),

@@ -18,7 +18,7 @@ class OuterNetPage extends StatelessWidget {
             subtitle: Text('按 /check-line/list 重建线路选择'),
           ),
           ListTile(
-            leading: Icon(Icons.swap_hor),
+            leading: Icon(Icons.swap_horiz),
             title: Text('切换线路'),
             subtitle: Text('outer_net_controller'),
           ),

@@ -51,7 +51,7 @@ class _AccountSettingPageState extends State<AccountSettingPage> {
             child: const Text('取消'),
           ),
           TextButton(
-            onPressed: () => Get.back(ctrl.text.trim()),
+            onPressed: () => Get.back(result: ctrl.text.trim()),
             child: const Text('保存'),
           ),
         ],

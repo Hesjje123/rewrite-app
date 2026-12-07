@@ -4,10 +4,7 @@ import 'package:get/get.dart';
 /// 心事列表页（原包 mine_sixin_list）：按分类展示心事条目。
 /// 心事数据服务端暂无接口（ApiEndPoint 未登记），先本地占位，重建时补接口接入。
 class MineSixinListPage extends StatefulWidget {
-  const MineSixinListPage({
-    super.key,
-    required this.categoryTitle,
-  });
+  const MineSixinListPage({super.key, this.categoryTitle = '全部'});
 
   final String categoryTitle;
 

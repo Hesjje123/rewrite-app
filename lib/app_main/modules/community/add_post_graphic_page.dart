@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:image_picker/image_picker.dart';
 import '../../net/api_end_point.dart';
 
 /// 发帖页：图文（原包 community/add_post_graphic_page 子集）
@@ -17,9 +18,10 @@ class _AddPostGraphicPageState extends State<AddPostGraphicPage> {
 
   Future<void> _pickImage() async {
     // 原包 image_picker_service + 上传 /upload/image
-    // 重建时接 image_picker，接入 upload 接口后填 fileId
-    final file = await Get.dialog<String>('选择图片（占位）', barrierDismissible: false);
-    if (file != null) setState(() => _images.add(file));
+    // 重建时接入 upload 接口后填 fileId
+    final picker = ImagePicker();
+    final file = await picker.pickImage(source: ImageSource.gallery);
+    if (file != null) setState(() => _images.add(file.path));
   }
 
   Future<void> _submit() async {

@@ -1,11 +1,11 @@
 import 'package:dio/dio.dart';
-import 'package:get/get.dart';
+import 'package:get/get.dart' hide Response;
 import 'api_service.dart';
 
 /// 接口定义点（原包 net/api_end_point.dart 的付费子集已删除）。
 /// 新增接口在此登记，服务端同步配置路由。
 class ApiEndPoint {
-  static const _s = ApiService();
+  static final _s = ApiService();
 
   // —— 启动 ——
   static Future<Map<String, dynamic>> fetchAppInfo() async =>

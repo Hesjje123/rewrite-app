@@ -6,7 +6,8 @@ class UseDarkMode extends GetMiddleware {
   @override
   void onStart(RouteSettings settings) {
     Get.changeThemeMode(
-      GetPlatformOps.isPlatformDarkMode()
+      WidgetsBinding.instance.platformDispatcher.platformBrightness ==
+              Brightness.dark
           ? ThemeMode.dark
           : ThemeMode.light,
     );

@@ -13,9 +13,9 @@ class RewriteApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return GetMaterialApp(
-      title: Env.appName,
+      title: 'RewriteApp',
       initialBinding: BindingsBuilder(() {
-        Get.put(const Env());
+        Get.put(Env());
       }),
       initialRoute: '/splash',
       getPages: Routers.routes,

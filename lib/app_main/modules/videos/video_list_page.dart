@@ -28,8 +28,7 @@ class _VideoListPageState extends State<VideoListPage> {
     if (_loading && !refresh) return;
     setState(() => _loading = true);
     try {
-      final res = await ApiEndPoint.videoList(_page);
-      final list = res['list'] as List? ?? [];
+      final list = await ApiEndPoint.videoList(_page);
       if (refresh) {
         _videos = list;
       } else {
