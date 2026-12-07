@@ -6,6 +6,7 @@ on:
     paths:
       - 'lib/**'
       - 'pubspec.yaml'
+      - 'android/**'
       - '.github/workflows/build.yml'
   workflow_dispatch:
 
